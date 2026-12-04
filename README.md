@@ -4,14 +4,14 @@
 
 Карты и маршруты по расчётной тени для Android: офлайн-поиск, сохранённые участки, рельеф, Canvas и MapLibre GL.
 
-**[Последний релиз](https://github.com/jeronimo701/ShadeRoutes/releases/latest)** · [Изменения](CHANGELOG.md) · [Исходный архив](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0-source.zip)
+**[Последний релиз](https://github.com/jeronimo701/ShadeRoutes/releases/latest)** · [Изменения](CHANGELOG.md) · [Исходный архив](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2-source.zip)
 
-## Скачать 1.0.0
+## Скачать 1.0.2
 
 | Файл | Назначение |
 | --- | --- |
-| [ShadeRoutes-1.0.0.apk](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0.apk) | Готовый APK |
-| [ShadeRoutes-1.0.0-GL.apk](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0-GL.apk) | MapLibre GL, отдельное приложение |
+| [ShadeRoutes-1.0.2.apk](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2.apk) | Готовый APK |
+| [ShadeRoutes-1.0.2-GL.apk](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2-GL.apk) | MapLibre GL, отдельное приложение |
 
 Нужен **Android 8.0 или новее**. APK устанавливается напрямую на устройство. Для обновления уже установленного приложения нужна совместимая подпись; ключи в исходники не включены. Собственная сборка, подписанная другим ключом, не обновит официальный APK поверх установленной копии.
 
@@ -28,11 +28,11 @@
 
 <img src="docs/screen-main.png" width="300" alt="Главный экран"> <img src="docs/screen-gl.png" width="300" alt="Версия MapLibre GL">
 
-Снимки сделаны из опубликованных APK в отдельном эмуляторе Android 15.
+Снимки основного интерфейса сделаны в версии 1.0.0 в отдельном эмуляторе Android 15. В 1.0.2 изменено открытие выбора района; общий вид карты сохранён.
 
 ## В этой версии
 
-Первый публичный релиз 1.0.0. Поиск и А/Б вынесены в заголовок карты и на нижнюю панель Flex. Настройки экрана, сохранённые участки и демонстрационные места собраны в настройках.
+Кнопка «Загрузить» на пустом участке сразу открывает выбор района и ставит рамку на выбранное место. Переходить через «Настройки → Район» больше не нужно. Изменение общее для Canvas и GL; по сообщению автора также проверено во Flex.
 
 ## Ограничения
 
@@ -46,7 +46,7 @@ JDK 17, Python 3, Gradle 8.11.1 и Android SDK 35 / Build Tools 35.0.0. Укаж
 
 ## Проверки
 
-Проверены контрольные суммы, подписи APK, номера версий, отсутствие отладочного флага, установка и запуск в отдельном эмуляторе Android 15. Пройдены 5 сценариев Node.js. Результаты: [docs/VALIDATION.json](docs/VALIDATION.json). Физический телефон, реальные серверы и особенности конкретных складных устройств в рамках этой публикации не проверялись.
+Проверены версии 1.0.2 / versionCode 27, подписи APK, совместимость подписей с 1.0.0, контрольные суммы и наличие нового обработчика в обоих APK. Пройдены 5 сценариев Node.js. Автор сообщил о проверке Canvas, GL и Flex. Результаты: [docs/VALIDATION.json](docs/VALIDATION.json). В рамках этой публикации повторный запуск на физическом телефоне и отдельная проверка Flex не выполнялись.
 
 ## Лицензии и материалы
 

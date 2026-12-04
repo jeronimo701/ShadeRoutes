@@ -2,7 +2,7 @@
 (function(){
  const q=id=>document.getElementById(id), main=q('map').parentElement, body=document.body;
  const dial=q('time-dial'), dialHome=q('dial-home'), flex=q('flex-deck'), panel=q('controls-sheet');
- const shell=q('layout-mode'), settings=q('primary-settings'), settingsPane=q('settings-pane');
+ const shell=q('layout-mode'), settings=q('primary-settings'), flexSettings=q('flex-settings'), settingsPane=q('settings-pane');
  const clock=q('map-time'), quick=q('flex-quick-time');
  const preferenceKey='shade-layout-mode-v1';
  let preference='auto', posture=null, current='', collapsed=false, settingsOpen=false, frame=0, held=null, heldAt=0, suppress=null;
@@ -79,21 +79,21 @@
   body.dataset.settingsOpen=String(settingsOpen);
   body.dataset.flexSettings=String(settingsOpen&&current==='flex');
   settingsPane.hidden=!settingsOpen;
-  settings.setAttribute('aria-expanded',String(settingsOpen));
+  for(const button of [settings,flexSettings])button.setAttribute('aria-expanded',String(settingsOpen));
  }
- function showSettings(open,returnFocus=true){
+ function showSettings(open,returnFocus=true,focusClose=true){
   if(open){
    settingsOpen=true;
    if(collapsed&&(current==='book'||current==='tablet'))togglePanel(true);
    window.MapSheet?.open('settings');
    syncSettings();
    q('sheet-content').scrollTop=0;
-   q('settings-close').focus({preventScroll:true});
+   if(focusClose)q('settings-close').focus({preventScroll:true});
   }else{
    if(!q('area-panel').hidden)q('area-close').click();
    settingsOpen=false;syncSettings();
-   if(current!=='book'&&current!=='tablet')window.MapSheet?.compact();
-   if(returnFocus)settings.focus({preventScroll:true});
+   if(current==='flex')window.MapSheet?.compact();
+   if(returnFocus)(current==='flex'?flexSettings:settings).focus({preventScroll:true});
   }
  }
  shell.addEventListener('change',()=>{
@@ -101,12 +101,12 @@
   try{localStorage.setItem(preferenceKey,preference);}catch{}
   queue();
  });
- settings.addEventListener('click',()=>showSettings(!settingsOpen));
+ for(const button of [settings,flexSettings])button.addEventListener('click',()=>showSettings(!settingsOpen));
  q('settings-close').addEventListener('click',()=>showSettings(false));
+ window.ShadeShowAreaPane=()=>{if(!settingsOpen)showSettings(true,false,false);};
  window.ShadeSettingsBack=()=>{if(!settingsOpen)return false;showSettings(false);return true;};
  window.ShadeAdaptiveBack=()=>{
   if(window.ShadeSettingsBack())return true;
-  if((current==='book'||current==='tablet')&&!collapsed){togglePanel(false);return true;}
   return false;
  };
  window.ShadeMainRoute=()=>{

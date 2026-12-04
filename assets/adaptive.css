@@ -233,11 +233,12 @@ body:is([data-adaptive=book],[data-adaptive=tablet]) #sheet-content>#interface-s
 }
 [data-interface-theme="dark"] .touch-option-header button{background:var(--night-surface);color:var(--ink)}
 
-/* Main screen prioritises search and A/B. Settings replace, not precede, the route controls. */
-header .layout-header-actions{gap:5px}
-header .layout-header-actions button{min-height:44px;padding-inline:8px}
-header #primary-search,header #primary-settings{background:#233f35;color:#f2fff9;border-color:#6b9985}
-header #primary-route{background:#a6e0cf;color:#132d29;border-color:#a6e0cf}
+/* Primary actions stay in the lower sheet or in the docked panel, never in the header. */
+.sheet-primary{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.2fr);gap:6px;width:100%;min-width:0;margin:0 0 6px;order:-1}
+.sheet-primary button{min-height:48px;min-width:0;padding:6px 8px;white-space:normal;font-size:15px;touch-action:manipulation}
+.sheet-primary #primary-route{background:#1a6251;color:#fff;border-color:#1a6251}
+#route[hidden]{display:none!important}
+[data-interface-theme="dark"] .sheet-primary #primary-route{background:var(--night-active);color:var(--night-accent);border-color:#87c9b6}
 #settings-pane[hidden]{display:none!important}
 #settings-pane{width:100%;min-width:0;order:-2}
 .settings-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:18px;margin-bottom:8px}
@@ -247,7 +248,6 @@ body[data-settings-open=true] #sheet-content>:not(#settings-pane){display:none}
 body[data-adaptive=flex][data-flex-settings=true] #controls-sheet{
  height:calc(100% - var(--flex-top) - var(--flex-gap));border-radius:0;padding-top:4px;
 }
-[data-interface-theme="dark"] header :is(#primary-search,#primary-settings){color:var(--ink);background:var(--night-raised);border-color:var(--night-border)}
 #map-search-form{padding:12px 10px 0}
 #map-search-form label{display:block;margin:0 0 7px;color:var(--muted)}
 #map-search-form>div{display:flex;gap:6px}
@@ -258,10 +258,8 @@ body[data-adaptive=flex][data-flex-settings=true] #controls-sheet{
 #map-search-results:empty{display:none}
 #map-search-results button small{display:block;color:var(--muted);margin-top:3px}
 @media(max-width:460px){
- header .layout-header-actions button{padding-inline:7px;font-size:12px}
- header b{font-size:14px}
  .flex-top{flex-wrap:wrap}
 }
-@media(max-width:340px){
- header .layout-header-actions button{padding-inline:5px}
-}
+
+/* The download shortcut opens the area editor, not a list of unrelated settings. */
+body[data-area-selecting=true] #settings-pane > :not(#area-panel){display:none}

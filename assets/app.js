@@ -1188,7 +1188,10 @@ function areaBounds(){
  return [lat-dy,lon-dx,lat+dy,lon+dx];
 }
 function chooseArea(open){
- selectingArea=open;$('area-panel').hidden=!open;
+ if(open)window.ShadeShowAreaPane?.();
+ selectingArea=open;
+ document.body.dataset.areaSelecting=String(open);
+ $('area-panel').hidden=!open;
  if(!open&&$('relief-demos'))setReliefMenu(false);
  $('download').setAttribute('aria-expanded',String(open));
  if(open){setFollow(false);window.MapSheet?.open('areas');listAreas();centerFields();fitArea();message('Перемести карту или задай центр участка');}

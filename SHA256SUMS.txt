@@ -1,3 +1,3 @@
-bccfdeb2d9b51b3d2355e0c3fdfb478dbd50103e74b2edc88782d0e5e2a84fc7  ShadeRoutes-1.0.0.apk
-dce98cb5cb888acb9b3f5e93ebcc412c6ba7a6475357b0eeff7be30e528cb0ba  ShadeRoutes-1.0.0-GL.apk
-77dc429a3fb4010c73358c0360e5aa38146aa001f3fc62dfbe3ec990d12bb05b  ShadeRoutes-1.0.0-source.zip
+ac6d66efa5e050f7457777e1934b10d6ba9520a5d734aade9468ff41cd43b5d3  ShadeRoutes-1.0.2.apk
+a882344ca4f10230c49a80f18a7320d1261e0d2ae1598d038389c6f55361d7dd  ShadeRoutes-1.0.2-GL.apk
+3797d7d47543f9236a378efa53d46c3907eeec623e2f5fb9a97b5e6c81da4355  ShadeRoutes-1.0.2-source.zip
