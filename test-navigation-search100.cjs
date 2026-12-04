@@ -1,0 +1,12 @@
+"use strict";
+const assert=require("node:assert/strict"), E=require("./assets/engine"), S=require("./assets/navigation-search"), T=require("./assets/terrain");
+const raw=require("./assets/zheleznovodsk.json"), real=E.data(raw,raw.shadeBounds);
+const road=real.roads.find(x=>x.t.name&&x.t.name.length>6);
+assert.ok(S.find(road.t.name,real).some(x=>x.kind==="street"&&x.label===road.t.name));
+for(const [id,title] of T.demos)assert.ok(S.find(title,real,T.demos).some(x=>x.kind==="demo"&&x.id===id));
+const p=[12,17,16,25], map={buildings:[{t:{"addr:street":"\u0443\u043b\u0438\u0446\u0430 \u0411\u0435\u0440\u0451\u0437\u043e\u0432\u0430\u044f","addr:housenumber":"7"},box:p},{t:{"addr:street":"\u0443\u043b\u0438\u0446\u0430 \u0411\u0435\u0440\u0451\u0437\u043e\u0432\u0430\u044f","addr:housenumber":"70"},box:p}]};
+const a=S.find("\u0431\u0435\u0440\u0435\u0437\u043e\u0432\u0430\u044f, 7",map);
+assert.equal(a.length,1);assert.equal(a[0].kind,"address");assert.deepEqual(a[0].p,[14,21]);
+assert.equal(S.find("\u0431\u0435\u0440\u0435\u0437",map).length,2);
+assert.deepEqual(S.find("X",map),[]);
+console.log("Offline place, street, exact address and all six demos passed.");

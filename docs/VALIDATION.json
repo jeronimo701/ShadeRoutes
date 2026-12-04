@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "apks": [
+    {
+      "file": "ShadeRoutes-1.0.0.apk",
+      "package": "app.shaderoutes",
+      "version_code": "25",
+      "version": "1.0.0",
+      "sha256": "bccfdeb2d9b51b3d2355e0c3fdfb478dbd50103e74b2edc88782d0e5e2a84fc7",
+      "bytes": 7496209,
+      "debuggable": false,
+      "emulator_launch": true,
+      "signature_verified": true,
+      "certificate_sha256": "4df9f742d3b10b58432ca67b0d5686ec9247c609a281446dcdd384772583ecd8"
+    },
+    {
+      "file": "ShadeRoutes-1.0.0-GL.apk",
+      "package": "app.shaderoutes.gl",
+      "version_code": "25",
+      "version": "1.0.0",
+      "sha256": "dce98cb5cb888acb9b3f5e93ebcc412c6ba7a6475357b0eeff7be30e528cb0ba",
+      "bytes": 7808064,
+      "debuggable": false,
+      "emulator_launch": true,
+      "signature_verified": true,
+      "certificate_sha256": "4649e62d036c0559f1ca124890cdc16d064ffe5c36ecbfefbbe823ebe7d3c352"
+    }
+  ],
+  "min_android": "8.0",
+  "min_sdk": 26,
+  "source_archive": "ShadeRoutes-1.0.0-source.zip",
+  "source_sha256": "77dc429a3fb4010c73358c0360e5aa38146aa001f3fc62dfbe3ec990d12bb05b",
+  "source_secret_pattern_scan": "no matches",
+  "unit_tests": null,
+  "node_test_scenarios": 5,
+  "physical_phone_tested": false,
+  "signing_keys_in_source": false
+}

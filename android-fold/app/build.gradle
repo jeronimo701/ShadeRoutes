@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' version '8.9.2' }
+def shadeRepo = rootDir.toPath().resolve('../..').normalize().toFile()
+android {
+ namespace 'app.shaderoutes'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'app.shaderoutes'
+  minSdk 26
+  targetSdk 34
+  versionCode (providers.gradleProperty('shadeProofCode').orElse('25').get().toInteger())
+  versionName (providers.gradleProperty('shadeProofVersion').orElse('1.0.0').get())
+ }
+ flavorDimensions += 'renderer'
+ productFlavors {
+  canvas { dimension 'renderer'; applicationId 'app.shaderoutes' }
+  gl { dimension 'renderer'; applicationId 'app.shaderoutes.gl' }
+ }
+ sourceSets {
+  main { res.srcDirs=[new File(shadeRepo,'res')] }
+  canvas { assets.srcDirs=[new File(shadeRepo,'assets')] }
+  gl { assets.srcDirs=[new File(rootDir,'generated-gl')] }
+ }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ packaging { resources { excludes += ['META-INF/DEPENDENCIES'] } }
+}
+dependencies {
+ implementation 'androidx.window:window-java:1.5.1'
+ implementation 'androidx.core:core:1.15.0'
+}
