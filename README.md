@@ -1,17 +1,25 @@
-![ShadeRoutes](docs/banner.png)
+![ShadeRoutes](docs/banner.svg)
 
 # ShadeRoutes
 
+[**Скачать последнюю версию**](https://github.com/jeronimo701/ShadeRoutes/releases/latest) · [Все выпуски](https://github.com/jeronimo701/ShadeRoutes/releases)
+
+**Canvas** · [![Добавить в Obtainium](docs/add-to-obtainium.svg)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.shaderoutes%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjeronimo701%252FShadeRoutes%2522%252C%2522author%2522%253A%2522jeronimo701%2522%252C%2522name%2522%253A%2522Canvas%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522fallbackToOlderReleases%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EShadeRoutes-%255B0-9.%255D%252B%255C%255C%255C%255C.apk%2524%255C%2522%257D%2522%257D)
+
+**MapLibre GL** · [![Добавить в Obtainium](docs/add-to-obtainium.svg)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.shaderoutes.gl%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjeronimo701%252FShadeRoutes%2522%252C%2522author%2522%253A%2522jeronimo701%2522%252C%2522name%2522%253A%2522MapLibre%2520GL%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522fallbackToOlderReleases%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EShadeRoutes-.%252A-GL%255C%255C%255C%255C.apk%2524%255C%2522%257D%2522%257D)
+
+Это два разных приложения; выберите установленный вариант. Конфигурации не смешивают Canvas и GL APK.
+
+Для автоматических обновлений установите [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest), затем нажмите кнопку выше и подтвердите добавление приложения.
+
 Карты и маршруты по расчётной тени для Android: офлайн-поиск, сохранённые участки, рельеф, Canvas и MapLibre GL.
 
-**[Последний релиз](https://github.com/jeronimo701/ShadeRoutes/releases/latest)** · [Изменения](CHANGELOG.md) · [Исходный архив](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2-source.zip)
-
-## Скачать 1.0.2
+## Скачать
 
 | Файл | Назначение |
 | --- | --- |
-| [ShadeRoutes-1.0.2.apk](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2.apk) | Готовый APK |
-| [ShadeRoutes-1.0.2-GL.apk](https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2-GL.apk) | MapLibre GL, отдельное приложение |
+| [Скачать APK](https://github.com/jeronimo701/ShadeRoutes/releases/latest) | Готовый APK |
+| [Скачать GL APK](https://github.com/jeronimo701/ShadeRoutes/releases/latest) | MapLibre GL, отдельное приложение |
 
 Нужен **Android 8.0 или новее**. APK устанавливается напрямую на устройство. Для обновления уже установленного приложения нужна совместимая подпись; ключи в исходники не включены. Собственная сборка, подписанная другим ключом, не обновит официальный APK поверх установленной копии.
 

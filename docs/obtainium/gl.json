@@ -1,0 +1,7 @@
+{
+  "id": "app.shaderoutes.gl",
+  "url": "https://github.com/jeronimo701/ShadeRoutes",
+  "author": "jeronimo701",
+  "name": "MapLibre GL",
+  "additionalSettings": "{\"fallbackToOlderReleases\":true,\"apkFilterRegEx\":\"^ShadeRoutes-.*-GL\\\\.apk$\"}"
+}

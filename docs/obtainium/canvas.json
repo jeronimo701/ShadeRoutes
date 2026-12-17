@@ -1,0 +1,7 @@
+{
+  "id": "app.shaderoutes",
+  "url": "https://github.com/jeronimo701/ShadeRoutes",
+  "author": "jeronimo701",
+  "name": "Canvas",
+  "additionalSettings": "{\"fallbackToOlderReleases\":true,\"apkFilterRegEx\":\"^ShadeRoutes-[0-9.]+\\\\.apk$\"}"
+}
